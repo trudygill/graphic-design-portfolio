@@ -1,0 +1,483 @@
+
+/* =====================================
+   1. GENERAL STYLES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F7F6F2;
+    color: #252722;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    padding: 100px 8%;
+    scroll-margin-top: 80px;
+}
+
+
+/* =====================================
+   2. HEADER AND NAVIGATION
+===================================== */
+
+header {
+    background-color: #F7F6F2;
+    border-bottom: 1px solid #DEDCD4;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    min-height: 75px;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    font-size: 12px;
+    color: #55574F;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #8A8E67;
+}
+
+
+/* =====================================
+   3. HERO / COVER SECTION
+===================================== */
+
+.hero {
+    min-height: 620px;
+    padding: 110px 8%;
+    background-color: #EAE9E1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.eyebrow {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #85886A;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(55px, 8vw, 100px);
+    font-weight: normal;
+    line-height: 1.05;
+    letter-spacing: -4px;
+    margin-bottom: 25px;
+}
+
+.hero > p:not(.eyebrow) {
+    max-width: 500px;
+    font-size: 16px;
+    color: #66675F;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #30352B;
+    color: #FFFFFF;
+    padding: 14px 28px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #85886A;
+}
+
+.student-information {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 35px;
+    margin-top: 75px;
+    padding-top: 25px;
+    border-top: 1px solid #C9C8BE;
+    width: 100%;
+}
+
+.student-information p {
+    font-size: 12px;
+    color: #65665E;
+}
+
+
+/* =====================================
+   4. INTRODUCTION SECTION
+===================================== */
+
+/* #introduction {
+    max-width: 1200px;
+}
+
+#introduction h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+#introduction p:not(.eyebrow) {
+    max-width: 750px;
+    color: #65665E;
+    margin-bottom: 15px;
+} */
+
+/* =====================================
+4. INTRODUCTION SECTION
+===================================== */
+
+/* =====================================
+4. INTRODUCTION SECTION
+===================================== */
+
+
+
+
+/* =====================================
+   5. DESIGN FUNDAMENTALS
+===================================== */
+
+#theory {
+    background-color: #EFEFE9;
+}
+
+#theory h2,
+#photoshop h2,
+#illustrator h2,
+#conclusion h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+#theory > p:not(.eyebrow),
+#photoshop > p:not(.eyebrow),
+#illustrator > p:not(.eyebrow) {
+    max-width: 650px;
+    color: #686960;
+    margin-bottom: 45px;
+}
+
+.theory-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 25px;
+}
+
+.theory-item {
+    background-color: #F7F6F2;
+    padding: 12px;
+}
+
+.theory-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: #DCDCD3;
+    margin-bottom: 15px;
+}
+
+.theory-item h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.theory-item p {
+    font-size: 13px;
+    color: #77786F;
+}
+
+
+/* =====================================
+   6. PHOTOSHOP SECTION
+===================================== */
+
+#photoshop {
+    background-color: #F7F6F2;
+}
+
+.project-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px 25px;
+}
+
+.project {
+    min-width: 0;
+}
+
+.project img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background-color: #E5E3DB;
+    transition: transform 0.4s ease;
+}
+
+.project img:hover {
+    transform: scale(1.02);
+}
+
+.project h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.project p {
+    font-size: 13px;
+    color: #77786F;
+}
+
+
+/* =====================================
+   7. ILLUSTRATOR SECTION
+===================================== */
+
+#illustrator {
+    background-color: #EFEFE9;
+}
+
+#illustrator .project {
+    background-color: #F7F6F2;
+    padding: 10px;
+}
+
+#illustrator .project img {
+    aspect-ratio: 4 / 3;
+}
+
+#illustrator .project h3,
+#illustrator .project p {
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+#illustrator .project p {
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   8. CONCLUSION SECTION
+===================================== */
+
+#conclusion {
+    text-align: center;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+#conclusion h2 {
+    margin-bottom: 25px;
+}
+
+#conclusion p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #686960;
+}
+
+
+/* =====================================
+   9. FOOTER
+===================================== */
+
+footer {
+    background-color: #30352B;
+    color: #F7F6F2;
+    text-align: center;
+    padding: 45px 8%;
+}
+
+footer p {
+    font-size: 12px;
+    margin-bottom: 10px;
+    color: #D1D2C9;
+}
+
+footer p:first-child {
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+footer a {
+    display: inline-block;
+    font-size: 12px;
+    margin: 15px 0;
+    color: #D5D7B8;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+}
+
+
+/* =====================================
+   10. RESPONSIVE DESIGN
+===================================== */
+
+@media screen and (max-width: 900px) {
+
+    nav {
+        flex-direction: column;
+        padding: 20px 5%;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .theory-gallery,
+    .project-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    section {
+        padding: 80px 6%;
+    }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    nav ul {
+        gap: 10px 15px;
+    }
+
+    nav ul li a {
+        font-size: 11px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 80px 6%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        letter-spacing: -2px;
+    }
+
+    .student-information {
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 45px;
+    }
+
+    .theory-gallery,
+    .project-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    #introduction h2,
+    #theory h2,
+    #photoshop h2,
+    #illustrator h2,
+    #conclusion h2 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 65px 6%;
+    }
+
+}
+.theory-item img,
+.project img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  background-color: #e6e4dd;
+  border-radius: 2px;
+  margin-bottom: 16px;
+  cursor: zoom-in;
+  transition: opacity 0.2s ease;
+}
+
+.theory-item img:hover,
+.project img:hover {
+  opacity: 0.9;
+}
+
+/* Click-to-open Lightbox */
+#lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.88);
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  cursor: zoom-out;
+}
+
+#lightbox.active {
+  display: flex;
+}
+
+#lightbox img {
+  max-width: 92vw;
+  max-height: 92vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 4px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
