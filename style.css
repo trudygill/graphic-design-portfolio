@@ -1,443 +1,194 @@
-
-/* =====================================
-   1. GENERAL STYLES
-===================================== */
-
+/* =========================================
+   RESET & BASE STYLES
+========================================= */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #F7F6F2;
-    color: #252722;
-    line-height: 1.7;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f5f4ef;
+  color: #1f1f1d;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
-    text-decoration: none;
-    color: inherit;
+  color: inherit;
+  text-decoration: none;
 }
 
 img {
-    max-width: 100%;
-    display: block;
+  display: block;
+  max-width: 100%;
 }
 
-section {
-    padding: 100px 8%;
-    scroll-margin-top: 80px;
-}
-
-
-/* =====================================
-   2. HEADER AND NAVIGATION
-===================================== */
-
+/* =========================================
+   HEADER & NAVIGATION
+========================================= */
 header {
-    background-color: #F7F6F2;
-    border-bottom: 1px solid #DEDCD4;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: rgba(245, 244, 239, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid #dcd9d0;
 }
 
 nav {
-    min-height: 75px;
-    padding: 15px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
 }
 
 .logo {
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
 }
 
 nav ul {
-    list-style: none;
-    display: flex;
-    gap: 25px;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
 }
 
-nav ul li a {
-    font-size: 12px;
-    color: #55574F;
-    transition: color 0.3s ease;
+nav ul a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #4a4a46;
+  transition: color 0.2s ease;
 }
 
-nav ul li a:hover {
-    color: #8A8E67;
+nav ul a:hover {
+  color: #1f1f1d;
 }
 
+/* =========================================
+   MAIN LAYOUT & SECTIONS
+========================================= */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
 
-/* =====================================
-   3. HERO / COVER SECTION
-===================================== */
+section {
+  padding: 88px 0;
+  border-bottom: 1px solid #dcd9d0;
+}
 
-.hero {
-    min-height: 620px;
-    padding: 110px 8%;
-    background-color: #EAE9E1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+section:last-of-type {
+  border-bottom: none;
 }
 
 .eyebrow {
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: #85886A;
-    margin-bottom: 20px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #706e67;
+  margin-bottom: 12px;
 }
 
-.hero h1 {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: clamp(55px, 8vw, 100px);
-    font-weight: normal;
-    line-height: 1.05;
-    letter-spacing: -4px;
-    margin-bottom: 25px;
+h1 {
+  font-size: clamp(2.8rem, 6vw, 4.75rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  margin-bottom: 24px;
 }
 
-.hero > p:not(.eyebrow) {
-    max-width: 500px;
-    font-size: 16px;
-    color: #66675F;
-    margin-bottom: 30px;
+h2 {
+  font-size: clamp(1.9rem, 3.5vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+section > p {
+  max-width: 680px;
+  font-size: 1.05rem;
+  color: #4a4a46;
+}
+
+/* =========================================
+   HERO / COVER SECTION
+========================================= */
+.hero {
+  padding: 96px 0 88px;
+}
+
+.hero > p {
+  font-size: 1.12rem;
+  margin-bottom: 32px;
 }
 
 .button {
-    display: inline-block;
-    background-color: #30352B;
-    color: #FFFFFF;
-    padding: 14px 28px;
-    font-size: 12px;
-    letter-spacing: 1px;
-    transition: background-color 0.3s ease;
+  display: inline-block;
+  background-color: #1f1f1d;
+  color: #f5f4ef;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 14px 28px;
+  border-radius: 3px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
 .button:hover {
-    background-color: #85886A;
+  background-color: #3a3a36;
+  transform: translateY(-1px);
 }
 
 .student-information {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px 35px;
-    margin-top: 75px;
-    padding-top: 25px;
-    border-top: 1px solid #C9C8BE;
-    width: 100%;
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 1px solid #dcd9d0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px 32px;
 }
 
 .student-information p {
-    font-size: 12px;
-    color: #65665E;
+  font-size: 0.92rem;
+  color: #4a4a46;
 }
 
-
-/* =====================================
-   4. INTRODUCTION SECTION
-===================================== */
-
-/* #introduction {
-    max-width: 1200px;
+.student-information strong {
+  color: #1f1f1d;
 }
 
-#introduction h2 {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 48px;
-    font-weight: normal;
-    margin-bottom: 25px;
-}
-
-#introduction p:not(.eyebrow) {
-    max-width: 750px;
-    color: #65665E;
-    margin-bottom: 15px;
-} */
-
-/* =====================================
-4. INTRODUCTION SECTION
-===================================== */
-
-/* =====================================
-4. INTRODUCTION SECTION
-===================================== */
-
-
-
-
-/* =====================================
-   5. DESIGN FUNDAMENTALS
-===================================== */
-
-#theory {
-    background-color: #EFEFE9;
-}
-
-#theory h2,
-#photoshop h2,
-#illustrator h2,
-#conclusion h2 {
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 48px;
-    font-weight: normal;
-    margin-bottom: 15px;
-}
-
-#theory > p:not(.eyebrow),
-#photoshop > p:not(.eyebrow),
-#illustrator > p:not(.eyebrow) {
-    max-width: 650px;
-    color: #686960;
-    margin-bottom: 45px;
-}
-
-.theory-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 35px 25px;
-}
-
-.theory-item {
-    background-color: #F7F6F2;
-    padding: 12px;
-}
-
-.theory-item img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    background-color: #DCDCD3;
-    margin-bottom: 15px;
-}
-
-.theory-item h3 {
-    font-size: 17px;
-    margin-bottom: 8px;
-}
-
-.theory-item p {
-    font-size: 13px;
-    color: #77786F;
-}
-
-
-/* =====================================
-   6. PHOTOSHOP SECTION
-===================================== */
-
-#photoshop {
-    background-color: #F7F6F2;
-}
-
+/* =========================================
+   GALLERY GRIDS & CARDS
+========================================= */
+.theory-gallery,
 .project-gallery {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 45px 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px 32px;
+  margin-top: 44px;
+  align-items: start;
 }
 
+.theory-item,
 .project {
-    min-width: 0;
+  display: flex;
+  flex-direction: column;
 }
 
-.project img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    background-color: #E5E3DB;
-    transition: transform 0.4s ease;
-}
-
-.project img:hover {
-    transform: scale(1.02);
-}
-
-.project h3 {
-    font-size: 16px;
-    font-weight: 600;
-    margin-top: 15px;
-    margin-bottom: 5px;
-}
-
-.project p {
-    font-size: 13px;
-    color: #77786F;
-}
-
-
-/* =====================================
-   7. ILLUSTRATOR SECTION
-===================================== */
-
-#illustrator {
-    background-color: #EFEFE9;
-}
-
-#illustrator .project {
-    background-color: #F7F6F2;
-    padding: 10px;
-}
-
-#illustrator .project img {
-    aspect-ratio: 4 / 3;
-}
-
-#illustrator .project h3,
-#illustrator .project p {
-    margin-left: 8px;
-    margin-right: 8px;
-}
-
-#illustrator .project p {
-    margin-bottom: 8px;
-}
-
-
-/* =====================================
-   8. CONCLUSION SECTION
-===================================== */
-
-#conclusion {
-    text-align: center;
-    padding-top: 120px;
-    padding-bottom: 120px;
-}
-
-#conclusion h2 {
-    margin-bottom: 25px;
-}
-
-#conclusion p:not(.eyebrow) {
-    max-width: 650px;
-    margin: 0 auto;
-    color: #686960;
-}
-
-
-/* =====================================
-   9. FOOTER
-===================================== */
-
-footer {
-    background-color: #30352B;
-    color: #F7F6F2;
-    text-align: center;
-    padding: 45px 8%;
-}
-
-footer p {
-    font-size: 12px;
-    margin-bottom: 10px;
-    color: #D1D2C9;
-}
-
-footer p:first-child {
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 15px;
-}
-
-footer a {
-    display: inline-block;
-    font-size: 12px;
-    margin: 15px 0;
-    color: #D5D7B8;
-}
-
-footer a:hover {
-    color: #FFFFFF;
-}
-
-
-/* =====================================
-   10. RESPONSIVE DESIGN
-===================================== */
-
-@media screen and (max-width: 900px) {
-
-    nav {
-        flex-direction: column;
-        padding: 20px 5%;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px 20px;
-    }
-
-    .theory-gallery,
-    .project-gallery {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    section {
-        padding: 80px 6%;
-    }
-
-}
-
-
-@media screen and (max-width: 600px) {
-
-    nav ul {
-        gap: 10px 15px;
-    }
-
-    nav ul li a {
-        font-size: 11px;
-    }
-
-    .hero {
-        min-height: 550px;
-        padding: 80px 6%;
-    }
-
-    .hero h1 {
-        font-size: 55px;
-        letter-spacing: -2px;
-    }
-
-    .student-information {
-        flex-direction: column;
-        gap: 8px;
-        margin-top: 45px;
-    }
-
-    .theory-gallery,
-    .project-gallery {
-        grid-template-columns: 1fr;
-    }
-
-    #introduction h2,
-    #theory h2,
-    #photoshop h2,
-    #illustrator h2,
-    #conclusion h2 {
-        font-size: 38px;
-    }
-
-    section {
-        padding: 65px 6%;
-    }
-
-}
 .theory-item img,
 .project img {
   width: 100%;
@@ -447,15 +198,144 @@ footer a:hover {
   border-radius: 2px;
   margin-bottom: 16px;
   cursor: zoom-in;
-  transition: opacity 0.2s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .theory-item img:hover,
 .project img:hover {
-  opacity: 0.9;
+  transform: scale(1.03);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
 }
 
-/* Click-to-open Lightbox */
+.theory-item h3,
+.project h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 8px;
+}
+
+.theory-item p,
+.project p {
+  font-size: 0.94rem;
+  color: #4a4a46;
+  line-height: 1.6;
+}
+
+.project p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* =========================================
+   REPLICATION STEPS ACCORDION
+========================================= */
+.steps-accordion {
+  margin-top: 14px;
+  border-top: 1px solid #dcd9d0;
+  padding-top: 10px;
+}
+
+.steps-accordion summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #2b2b28;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.steps-accordion summary:hover {
+  color: #000000;
+}
+
+.steps-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.steps-accordion summary::after {
+  content: "+";
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.steps-accordion[open] summary::after {
+  content: "−";
+}
+
+.steps-accordion ol {
+  margin: 10px 0 4px;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #444440;
+}
+
+.steps-accordion li {
+  margin-bottom: 6px;
+}
+
+.steps-accordion code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.84em;
+  background-color: #e6e4dd;
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+/* =========================================
+   CONCLUSION SECTION
+========================================= */
+#conclusion p:not(.eyebrow) {
+  max-width: 760px;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 32px 64px;
+  border-top: 1px solid #dcd9d0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.88rem;
+  color: #5c5b55;
+}
+
+footer p:first-child {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #1f1f1d;
+}
+
+footer a {
+  font-weight: 600;
+  color: #1f1f1d;
+  transition: opacity 0.2s ease;
+}
+
+footer a:hover {
+  opacity: 0.7;
+}
+
+/* =========================================
+   CLICK-TO-OPEN IMAGE LIGHTBOX
+========================================= */
 #lightbox {
   display: none;
   position: fixed;
@@ -480,4 +360,47 @@ footer a:hover {
   object-fit: contain;
   border-radius: 4px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+========================================= */
+@media (max-width: 960px) {
+  .theory-gallery,
+  .project-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  nav ul {
+    gap: 16px;
+  }
+
+  main {
+    padding: 0 20px;
+  }
+
+  section {
+    padding: 64px 0;
+  }
+
+  .theory-gallery,
+  .project-gallery {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 20px 48px;
+  }
 }
